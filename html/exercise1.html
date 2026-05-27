@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learning about Container CSS | Exercise 1</title>
+    <style>
+        .container {
+            border: 10px solid black;
+            margin: 20px;
+            padding: 10px;
+            height: 300px;
+            display: flex;
+            background-color: lightblue;
+        }
+
+        .box-div {
+            display: flex;
+            flex-direction: column;
+            width: 50%;
+            height:210px;
+            background-color: wheat;
+        }
+
+        .box-div2 {
+            padding: 5px;
+            height:190px;
+            width: 50%;
+            background-color: cornsilk;
+            border: 5px solid red;
+        }
+
+        .box {
+            border: 5px solid red;
+            height: 50%;
+            margin: 10px;
+            background-color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        a {
+            text-decoration: none;
+            color: black;
+            cursor: pointer;
+        }
+
+        a:hover {
+            text-decoration: underline;
+            color: red;
+            cursor: pointer;
+        }
+
+        a:active {
+            color: blue;
+            cursor: pointer;
+        }
+
+        a:visited {
+            color: green;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box-div">
+            <div class="box">This is box 1</div>
+            <div class="box">
+                <a href="https://www.google.com" target="_blank">Google</a>
+            </div>
+        </div>
+        <div class="box-div2">This is box 3</div>
+    </div>
+</body>
+</html>
